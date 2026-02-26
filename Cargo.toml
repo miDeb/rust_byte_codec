@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "byte_codec",
+    "byte_codec_derive"
+]
+resolver = "2"

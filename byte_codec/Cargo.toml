@@ -1,0 +1,9 @@
+[package]
+name = "byte_codec"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+byte_codec_derive = { path = "../byte_codec_derive", version = "0.1.0" }
+thiserror = "2.0"
+zerocopy = { version = "0.8", features = ["derive"] }
